@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/nextmn/logrus-formatter v0.3.0
 	github.com/sirupsen/logrus v1.10.2
-	github.com/urfave/cli/v3 v3.15.0
+	github.com/urfave/cli/v3 v3.15.2
 )
 
 require golang.org/x/sys v0.49.0 // indirect
